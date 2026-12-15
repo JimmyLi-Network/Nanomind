@@ -1,3 +1,5 @@
+[![This repository is deprecated. The entire NanoMind runtime has been merged into CrossInfer.](assets/runtime-notice.svg)](https://github.com/jimmy-yilong-li/CrossInfer)
+
 <div align="center">
 
 # NanoMind
@@ -20,10 +22,6 @@
 **Multimodal intelligence on a small, battery-powered device. Entirely offline.**
 
 </div>
-
-> [!IMPORTANT]
-> **NanoMind's latest implementation and code have been merged into [CrossInfer](https://github.com/jimmy-yilong-li/CrossInfer).**
-> Visit CrossInfer for the current implementation and ongoing development. This repository retains the NanoMind paper and earlier model assets.
 
 <p align="center">
   <img src="assets/nanomind-device.png" width="800" alt="NanoMind prototype with a camera, microphone, speaker, and battery module">

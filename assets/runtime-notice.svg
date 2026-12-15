@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="68" viewBox="0 0 900 68" role="img" aria-labelledby="notice">
+  <title id="notice">This repository is deprecated. The entire NanoMind runtime has been merged into CrossInfer.</title>
+  <style>
+    .panel { fill: #fff1f2; stroke: #f5a3aa; }
+    .ink { color: #bc1726; }
+    @media (prefers-color-scheme: dark) {
+      .panel { fill: #310f16; stroke: #9c3b46; }
+      .ink { color: #ff858e; }
+    }
+  </style>
+  <rect class="panel" x="1" y="1" width="898" height="66" rx="9" stroke-width="2"/>
+  <g class="ink" fill="currentColor" font-family="Arial, Helvetica, sans-serif" font-weight="700">
+    <g fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M33 21 47 46H19Z M33 30v7 M33 41v.3"/>
+      <path d="M865 41l13-13m-11 0h11v11"/>
+    </g>
+    <text x="59" y="41" font-size="19" textLength="188" lengthAdjust="spacingAndGlyphs">REPO DEPRECATED</text>
+    <path d="M262 18v32" stroke="currentColor" stroke-opacity=".4" stroke-width="2"/>
+    <text x="281" y="41" font-size="19" textLength="565" lengthAdjust="spacingAndGlyphs">The entire NanoMind runtime has been merged into <tspan text-decoration="underline">CrossInfer</tspan></text>
+  </g>
+</svg>
